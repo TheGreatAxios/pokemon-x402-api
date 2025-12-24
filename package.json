@@ -1,0 +1,22 @@
+{
+  "name": "pokemon-x402-api",
+  "type": "module",
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@daydreamsai/ai-sdk-provider": "^0.1.5",
+    "@daydreamsai/cli": "^0.3.22",
+    "@daydreamsai/core": "^0.3.22",
+    "hono": "^4.11.1",
+    "pokedex-promise-v2": "^4.2.1",
+    "viem": "^2.43.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.17",
+    "tsx": "^4.7.1",
+    "typescript": "^5.8.3"
+  }
+}
